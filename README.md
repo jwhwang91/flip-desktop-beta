@@ -9,6 +9,6 @@ FLIP Desktop은 컴퓨터에서 쓰시는 프로그램을 함께 다루고, 작�
 | Mac | macOS 13 이상 (Apple 칩, Intel) | `FLIP-버전-mac.dmg` |
 | Windows | Windows 10 22H2 또는 11, 64비트 | `FLIP-버전-win-setup.exe` |
 
-요청을 처리하려면 연결할 AI가 필요합니다. 컴퓨터에 로그인된 Claude Code가 있으면 바로 시작하고, 없으면 처음 실행할 때 고를 수 있습니다.
+처음 실행하면 DeckFlip 로그인이 필요합니다. 계정이 없으면 열리는 페이지에서 만들 수 있습니다. 그다음 연결할 AI를 고릅니다. 컴퓨터에 로그인된 Claude Code가 있으면 바로 시작합니다. 계정의 AI 크레딧으로 쓰는 DeckFlip AI는 준비 중입니다.
 
 베타 버전이므로 중요한 작업은 결과를 꼭 확인해 주십시오.
